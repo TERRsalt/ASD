@@ -1,4 +1,5 @@
 .build
+.clang-tidy
 .hidden
 .tera
 
